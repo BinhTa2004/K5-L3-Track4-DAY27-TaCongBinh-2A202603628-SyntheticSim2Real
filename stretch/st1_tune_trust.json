@@ -1,0 +1,257 @@
+{
+  "mshv": "2A202603628",
+  "grid_size": 144,
+  "feasible_count": 144,
+  "best_grid_entry": {
+    "min_iou": 0.6,
+    "min_score": 0.7,
+    "kept_in_audit": 42,
+    "kept_total": 445,
+    "clean_precision_kept": 1.0,
+    "dirty_rejection_recall": 1.0
+  },
+  "default": {
+    "min_iou": 0.6,
+    "min_score": 0.55,
+    "trust_report": {
+      "total": 640,
+      "kept": 445,
+      "retention_rate": 0.695312,
+      "dropped_missing": 65,
+      "dropped_low_iou": 65,
+      "dropped_ghost": 65
+    },
+    "audit_quality": {
+      "kept_in_audit": 42,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "residual_noise_rate": 0.0
+    },
+    "dedup_stats": {
+      "candidates_in": 445,
+      "dropped_val_leak": 24,
+      "dropped_duplicate": 108,
+      "kept_final": 313
+    },
+    "total_curated_pool": 720,
+    "selected_alpha": 0.2,
+    "selection": {
+      "selected_alpha": 0.2,
+      "baseline_day_clear_f1": 0.972067,
+      "min_allowed_day_clear_f1": 0.932067,
+      "selected_night_rain_recall": 0.916667,
+      "selected_day_clear_f1": 0.936288,
+      "selected_day_clear_recall": 0.938889,
+      "eligible_alphas": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "rejected_alphas": [
+        0.3,
+        0.45,
+        0.65,
+        0.85
+      ]
+    },
+    "at_selected_alpha_default_th": {
+      "alpha": 0.2,
+      "night_rain_recall": 0.916667,
+      "day_clear_recall": 0.938889,
+      "day_clear_f1": 0.936288,
+      "macro_recall": 0.938889,
+      "ece": 0.040238
+    },
+    "calibrated_threshold": {
+      "threshold": 0.65,
+      "night_rain_f1": 0.928571,
+      "night_rain_recall": 0.866667,
+      "day_clear_fpr": 0.044444
+    },
+    "calibrated_night_rain_recall": 0.866667,
+    "calibrated_day_clear_f1": 0.913295,
+    "sweep": [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.683333,
+        "day_clear_recall": 0.966667,
+        "day_clear_f1": 0.972067,
+        "macro_recall": 0.8875,
+        "ece": 0.042681
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.866667,
+        "day_clear_recall": 0.944444,
+        "day_clear_f1": 0.944444,
+        "macro_recall": 0.927778,
+        "ece": 0.041133
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.916667,
+        "day_clear_recall": 0.938889,
+        "day_clear_f1": 0.936288,
+        "macro_recall": 0.938889,
+        "ece": 0.040238
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.916667,
+        "day_clear_recall": 0.922222,
+        "day_clear_f1": 0.919668,
+        "macro_recall": 0.934722,
+        "ece": 0.035228
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.95,
+        "day_clear_recall": 0.888889,
+        "day_clear_f1": 0.901408,
+        "macro_recall": 0.918056,
+        "ece": 0.034189
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.983333,
+        "day_clear_recall": 0.872222,
+        "day_clear_f1": 0.874652,
+        "macro_recall": 0.913889,
+        "ece": 0.037671
+      },
+      {
+        "alpha": 0.85,
+        "night_rain_recall": 1.0,
+        "day_clear_recall": 0.766667,
+        "day_clear_f1": 0.784091,
+        "macro_recall": 0.859722,
+        "ece": 0.034991
+      }
+    ]
+  },
+  "tuned": {
+    "min_iou": 0.6,
+    "min_score": 0.7,
+    "trust_report": {
+      "total": 640,
+      "kept": 445,
+      "retention_rate": 0.695312,
+      "dropped_missing": 65,
+      "dropped_low_iou": 65,
+      "dropped_ghost": 65
+    },
+    "audit_quality": {
+      "kept_in_audit": 42,
+      "clean_precision_kept": 1.0,
+      "dirty_rejection_recall": 1.0,
+      "residual_noise_rate": 0.0
+    },
+    "dedup_stats": {
+      "candidates_in": 445,
+      "dropped_val_leak": 24,
+      "dropped_duplicate": 108,
+      "kept_final": 313
+    },
+    "total_curated_pool": 720,
+    "selected_alpha": 0.2,
+    "selection": {
+      "selected_alpha": 0.2,
+      "baseline_day_clear_f1": 0.972067,
+      "min_allowed_day_clear_f1": 0.932067,
+      "selected_night_rain_recall": 0.916667,
+      "selected_day_clear_f1": 0.936288,
+      "selected_day_clear_recall": 0.938889,
+      "eligible_alphas": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "rejected_alphas": [
+        0.3,
+        0.45,
+        0.65,
+        0.85
+      ]
+    },
+    "at_selected_alpha_default_th": {
+      "alpha": 0.2,
+      "night_rain_recall": 0.916667,
+      "day_clear_recall": 0.938889,
+      "day_clear_f1": 0.936288,
+      "macro_recall": 0.938889,
+      "ece": 0.040238
+    },
+    "calibrated_threshold": {
+      "threshold": 0.65,
+      "night_rain_f1": 0.928571,
+      "night_rain_recall": 0.866667,
+      "day_clear_fpr": 0.044444
+    },
+    "calibrated_night_rain_recall": 0.866667,
+    "calibrated_day_clear_f1": 0.913295,
+    "sweep": [
+      {
+        "alpha": 0.0,
+        "night_rain_recall": 0.683333,
+        "day_clear_recall": 0.966667,
+        "day_clear_f1": 0.972067,
+        "macro_recall": 0.8875,
+        "ece": 0.042681
+      },
+      {
+        "alpha": 0.1,
+        "night_rain_recall": 0.866667,
+        "day_clear_recall": 0.944444,
+        "day_clear_f1": 0.944444,
+        "macro_recall": 0.927778,
+        "ece": 0.041133
+      },
+      {
+        "alpha": 0.2,
+        "night_rain_recall": 0.916667,
+        "day_clear_recall": 0.938889,
+        "day_clear_f1": 0.936288,
+        "macro_recall": 0.938889,
+        "ece": 0.040238
+      },
+      {
+        "alpha": 0.3,
+        "night_rain_recall": 0.916667,
+        "day_clear_recall": 0.922222,
+        "day_clear_f1": 0.919668,
+        "macro_recall": 0.934722,
+        "ece": 0.035228
+      },
+      {
+        "alpha": 0.45,
+        "night_rain_recall": 0.95,
+        "day_clear_recall": 0.888889,
+        "day_clear_f1": 0.901408,
+        "macro_recall": 0.918056,
+        "ece": 0.034189
+      },
+      {
+        "alpha": 0.65,
+        "night_rain_recall": 0.983333,
+        "day_clear_recall": 0.872222,
+        "day_clear_f1": 0.874652,
+        "macro_recall": 0.913889,
+        "ece": 0.037671
+      },
+      {
+        "alpha": 0.85,
+        "night_rain_recall": 1.0,
+        "day_clear_recall": 0.766667,
+        "day_clear_f1": 0.784091,
+        "macro_recall": 0.859722,
+        "ece": 0.034991
+      }
+    ]
+  },
+  "delta": {
+    "kept_after_trust": 0,
+    "kept_after_dedup": 0,
+    "night_rain_recall_at_alpha_star_default_th": 0.0,
+    "night_rain_recall_calibrated_th": 0.0
+  }
+}
