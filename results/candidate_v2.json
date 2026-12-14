@@ -1,0 +1,71 @@
+{
+  "model_id": "det-v2-curated-synth",
+  "mshv": "2A202603628",
+  "selected_alpha": 0.2,
+  "calibrated_threshold": 0.65,
+  "ece": 0.040238,
+  "curated_gen_samples": 313,
+  "adapted_sim_samples": 407,
+  "val_per_slice": {
+    "day_clear": {
+      "precision": 0.951807,
+      "recall": 0.877778,
+      "f1": 0.913295,
+      "count": 360
+    },
+    "day_occluded": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "count": 72
+    },
+    "night_clear": {
+      "precision": 0.925926,
+      "recall": 0.833333,
+      "f1": 0.877193,
+      "count": 60
+    },
+    "night_rain": {
+      "precision": 1.0,
+      "recall": 0.866667,
+      "f1": 0.928571,
+      "count": 120
+    }
+  },
+  "weights": [
+    1.136899,
+    -1.022518,
+    0.838849,
+    -0.935238,
+    0.909597,
+    -0.746196,
+    0.636047,
+    -0.901238,
+    0.90631,
+    -0.683735,
+    0.65998,
+    -0.554242,
+    0.822186,
+    -0.586173,
+    0.704103,
+    -0.801234,
+    0.885678,
+    -0.9642,
+    0.845406,
+    -0.924281,
+    0.692703,
+    -0.954988,
+    0.080085,
+    -0.007545,
+    -0.043682,
+    0.193111,
+    0.016275,
+    -0.000894,
+    -0.18043,
+    0.163962,
+    0.187005,
+    -0.109808
+  ],
+  "bias": -0.026436,
+  "handoff_note": "Ứng viên det-v2 bàn giao sang Lab Day 28 (Buổi 13) để kiểm thử vòng kín & cổng phát hành."
+}
